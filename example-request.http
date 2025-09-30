@@ -1,0 +1,17 @@
+// Check service health
+GET http://localhost:61533/health
+
+###
+// Create Audit Event
+POST http://localhost:61533/api/v1/audit-event
+Content-Type: application/json
+
+{
+    "userId": 24,
+    "tenantId": 123,
+    "eventType": "GO2_WORKSPACE_SIGIN_PERMITTED",
+    "action": "go2.workspace.sign-in",
+    "permitted": false
+}
+
+###
